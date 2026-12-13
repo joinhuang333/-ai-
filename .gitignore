@@ -1,0 +1,27 @@
+# 大文件（安装包/压缩包），不进仓库
+*.msi
+*.exe
+*.zip
+*.7z
+*.rar
+*.iso
+
+# 依赖目录
+node_modules/
+**/node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 日志与临时文件
+*.log
+stderr.log
+stdout.log
+*.tmp
+
+# 构建产物
+dist/
+target/
+build/
